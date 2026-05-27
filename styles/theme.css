@@ -207,13 +207,30 @@ footer {
 }
 
 
-/* Fix yellow warning box text */
-[data-testid="stWarning"] {
+/* Fix warning box */
+div[data-testid="stWarning"] {
+    background-color: #FFF3CD !important;
+}
+
+div[data-testid="stWarning"] * {
     color: #856404 !important;
 }
 
-[data-testid="stWarning"] p {
+.stWarning {
     color: #856404 !important;
+}
+
+.stWarning p {
+    color: #856404 !important;
+}
+
+/* Fix all alert boxes text */
+div[role="alert"] p {
+    color: #3D0F1F !important;
+}
+
+div[role="alert"] * {
+    color: #3D0F1F !important;
 }
 
 /* Fix form field labels */
