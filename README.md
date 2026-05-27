@@ -8,7 +8,7 @@ CardioSense is an AI-powered web application that predicts the likelihood of hea
 
 ## 🖥️ Live Demo
 
-> _Add your deployed link here after deployment_
+https://cardiosense-ijhhjpkaentcqce7s64pfv.streamlit.app/Result
 
 ---
 
