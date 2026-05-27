@@ -205,3 +205,27 @@ footer {
 [data-testid="stAppViewBlockContainer"] > div:first-child h1:first-child {
     display: none !important;
 }
+
+
+/* Fix yellow warning box text */
+[data-testid="stWarning"] {
+    color: #856404 !important;
+}
+
+[data-testid="stWarning"] p {
+    color: #856404 !important;
+}
+
+/* Fix form field labels */
+[data-testid="stForm"] label,
+[data-testid="stForm"] p,
+[data-testid="stSlider"] label,
+[data-testid="stSlider"] p,
+[data-testid="stSelectbox"] label,
+[data-testid="stSelectbox"] p,
+[data-testid="stNumberInput"] label,
+[data-testid="stNumberInput"] p {
+    color: #3D0F1F !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+}
