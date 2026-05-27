@@ -81,7 +81,7 @@ else:
             return "background-color: #FCEBEB; color: #8B2040; font-weight: 500;"
         return "background-color: #EAF3DE; color: #3B6D11; font-weight: 500;"
 
-    styled = df.style.applymap(highlight_result, subset=["Result"])
+    styled = df.style.map(highlight_result, subset=["Result"])
 
     st.dataframe(styled, use_container_width=True, hide_index=True)
 
