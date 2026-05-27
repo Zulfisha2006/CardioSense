@@ -1,0 +1,207 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Inter:wght@300;400;500;600&display=swap');
+
+/* ── Global ── */
+html, body, .stApp {
+    background-color: #FDF0F4 !important;
+    font-family: 'Inter', sans-serif !important;
+}
+
+/* ── Hide default streamlit top header ── */
+header[data-testid="stHeader"] {
+    background-color: #FDF0F4 !important;
+    border-bottom: 1px solid #F0B8CB !important;
+}
+
+/* ── Sidebar ── */
+section[data-testid="stSidebar"] {
+    background-color: #FDF0F4 !important;
+    border-right: 1px solid #F0B8CB !important;
+}
+
+section[data-testid="stSidebar"] * {
+    color: #3D0F1F !important;
+    background-color: transparent !important;
+}
+
+section[data-testid="stSidebar"] a {
+    color: #5C2030 !important;
+    font-size: 14px !important;
+    font-weight: 400 !important;
+    text-decoration: none !important;
+}
+
+section[data-testid="stSidebar"] a:hover {
+    color: #8B2040 !important;
+}
+
+/* ── Headings ── */
+h1 {
+    font-family: 'Playfair Display', serif !important;
+    color: #3D0F1F !important;
+    font-size: 2.6rem !important;
+    line-height: 1.2 !important;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif !important;
+    color: #3D0F1F !important;
+    font-size: 1.8rem !important;
+}
+
+h3 {
+    font-family: 'Inter', sans-serif !important;
+    color: #3D0F1F !important;
+    font-size: 1rem !important;
+    font-weight: 600 !important;
+}
+
+p, li, label, span, div {
+    font-family: 'Inter', sans-serif !important;
+}
+
+/* ── Buttons ── */
+.stButton > button {
+    background-color: #8B2040 !important;
+    color: #FFFFFF !important;
+    border: none !important;
+    border-radius: 10px !important;
+    font-family: 'Inter', sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    padding: 12px 28px !important;
+    box-shadow: 0 2px 8px rgba(139,32,64,0.25) !important;
+    transition: background 0.2s !important;
+}
+
+.stButton > button:hover {
+    background-color: #6B1530 !important;
+    color: #FFFFFF !important;
+}
+
+/* ── SELECT BOX — fix dark dropdown ── */
+[data-testid="stSelectbox"] > div > div {
+    background-color: #FFFFFF !important;
+    border: 1.5px solid #E8A0B8 !important;
+    border-radius: 8px !important;
+    color: #3D0F1F !important;
+}
+
+[data-testid="stSelectbox"] > div > div > div {
+    color: #3D0F1F !important;
+    background-color: #FFFFFF !important;
+}
+
+/* Dropdown list popup */
+[data-baseweb="popover"] {
+    background-color: #FFFFFF !important;
+}
+
+[data-baseweb="menu"] {
+    background-color: #FFFFFF !important;
+}
+
+[data-baseweb="option"] {
+    background-color: #FFFFFF !important;
+    color: #3D0F1F !important;
+}
+
+[data-baseweb="option"]:hover {
+    background-color: #F7D6E3 !important;
+    color: #3D0F1F !important;
+}
+
+ul[role="listbox"] {
+    background-color: #FFFFFF !important;
+}
+
+ul[role="listbox"] li {
+    background-color: #FFFFFF !important;
+    color: #3D0F1F !important;
+}
+
+ul[role="listbox"] li:hover {
+    background-color: #F7D6E3 !important;
+}
+
+/* ── Number Input ── */
+[data-testid="stNumberInput"] input {
+    background-color: #FFFFFF !important;
+    border: 1.5px solid #E8A0B8 !important;
+    border-radius: 8px !important;
+    color: #3D0F1F !important;
+}
+
+[data-testid="stNumberInput"] button {
+    background-color: #F7D6E3 !important;
+    color: #3D0F1F !important;
+    border: none !important;
+}
+
+/* ── Sliders ── */
+[data-testid="stSlider"] [data-baseweb="slider"] [role="slider"] {
+    background-color: #8B2040 !important;
+}
+
+/* ── Form container ── */
+[data-testid="stForm"] {
+    background-color: white !important;
+    border: 1px solid #EFC0D0 !important;
+    border-radius: 14px !important;
+    padding: 1.5rem !important;
+}
+
+/* ── Expander ── */
+[data-testid="stExpander"] {
+    background-color: white !important;
+    border: 1px solid #EFC0D0 !important;
+    border-radius: 10px !important;
+    margin-bottom: 8px !important;
+}
+
+[data-testid="stExpander"] summary p {
+    color: #3D0F1F !important;
+    font-weight: 500 !important;
+    font-size: 14px !important;
+}
+
+/* ── Dataframe ── */
+[data-testid="stDataFrame"] {
+    border: 1px solid #EFC0D0 !important;
+    border-radius: 10px !important;
+}
+
+/* ── Divider ── */
+hr {
+    border-color: #EFC0D0 !important;
+    margin: 1.5rem 0 !important;
+}
+
+/* ── Metrics ── */
+[data-testid="stMetric"] {
+    background-color: white !important;
+    border: 1px solid #EFC0D0 !important;
+    border-radius: 12px !important;
+    padding: 1rem !important;
+}
+
+/* ── Hide Streamlit auto-generated sidebar nav & top page title ── */
+[data-testid="stSidebarNav"] {
+    display: none !important;
+}
+
+[data-testid="stSidebarNavItems"] {
+    display: none !important;
+}
+
+#MainMenu {
+    display: none !important;
+}
+
+footer {
+    display: none !important;
+}
+
+/* Hide the "keyb..." page name at top */
+[data-testid="stAppViewBlockContainer"] > div:first-child h1:first-child {
+    display: none !important;
+}
